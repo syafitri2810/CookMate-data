@@ -37,5 +37,29 @@
       "bahan": "Beras:150:gram:1;Dada Ayam:200:gram:1;Bawang Putih:3:siung:1;Daun Bawang:2:batang:1;Kecap Manis:2:sdm:0;Seledri:1:batang:0;Kaldu Bubuk:1:sdt:0;Garam:::0;Merica Bubuk:::0",
       "langkah": "Cuci 150 gram beras, masukkan ke panci bersama 1,2 liter air dan 1 sendok teh garam. Didihkan dengan api sedang lalu kecilkan api.~Masak 35 sampai 40 menit sambil diaduk setiap 5 menit agar tidak lengket di dasar, hingga beras hancur dan bubur mengental.~Rebus 200 gram dada ayam dengan 400 ml air dan 2 siung bawang putih yang digeprek selama 15 menit hingga matang dan tidak ada bagian merah muda. Angkat, suwir halus, lalu sisakan kaldunya.~Tambahkan 1 sendok teh kaldu bubuk dan sedikit merica ke bubur. Bila terlalu kental, tuang sedikit kaldu rebusan ayam.~Iris halus daun bawang, seledri, dan 1 siung bawang putih sisanya. Tata bubur di mangkuk, taburi ayam suwir dan irisan, lalu tambahkan kecap manis."
     }
+    {
+      "nama_kategori": "Makan Siang",
+      "nama": "Rendang Daging Sapi",
+      "deskripsi": "Masakan Padang berbumbu rempah dan santan yang dimasak lama hingga kering, legit, dan berwarna gelap.",
+      "biaya_estimasi": 65000,
+      "waktu_masak": 180,
+      "kesulitan": "Sulit",
+      "porsi": 6,
+      "gambar": "rendang_sapi",
+      "bahan": "Daging Sapi:500:gram:1;Santan:500:ml:1;Cabai Merah:10:buah:1;Bawang Merah:8:siung:1;Bawang Putih:4:siung:1;Jahe:2:ruas:1;Lengkuas:3:ruas:1;Serai:3:batang:1;Kunyit:2:ruas:1;Daun Jeruk:4:lembar:0;Daun Salam:2:lembar:0;Garam:::0",
+      "langkah": "Potong 500 gram daging sapi menjadi kotak sekitar 4 cm. Pilih daging yang masih ada sedikit lemaknya agar rendang tidak kering dan keras.~Haluskan cabai merah, bawang merah, bawang putih, jahe, lengkuas, dan kunyit. Memarkan serai.~Masukkan bumbu halus, 500 ml santan, serai, daun jeruk, daun salam, 1 sendok teh garam, dan daging ke panci tebal. Masak dengan api sedang selama 20 menit sambil terus diaduk hingga mendidih agar santan tidak pecah.~Kecilkan api lalu masak sekitar 90 menit sambil diaduk setiap 10 menit, hingga kuah menyusut, mengental, dan mulai berminyak.~Lanjutkan memasak 30 sampai 40 menit sambil lebih sering diaduk hingga bumbu mengering, daging empuk, dan warnanya cokelat gelap. Cicipi lalu tambahkan garam bila perlu.~Angkat. Rendang biasanya lebih enak setelah didiamkan semalam, dan tahan beberapa hari di kulkas."
+    },
+    {
+      "nama_kategori": "Makan Siang",
+      "nama": "Rawon Daging Sapi",
+      "deskripsi": "Sup daging sapi khas Jawa Timur berkuah hitam dari kluwek dengan aroma rempah yang kuat.",
+      "biaya_estimasi": 48000,
+      "waktu_masak": 120,
+      "kesulitan": "Sulit",
+      "porsi": 4,
+      "gambar": "rawon_sapi",
+      "bahan": "Daging Sapi:400:gram:1;Kluwek:3:butir:1;Bawang Merah:6:siung:1;Bawang Putih:4:siung:1;Kemiri:3:butir:1;Kunyit:1:ruas:1;Lengkuas:2:ruas:1;Serai:2:batang:1;Daun Jeruk:3:lembar:1;Cabai Merah:3:buah:0;Tauge:100:gram:0;Garam:::0;Minyak Goreng::sdm:0",
+      "langkah": "Potong 400 gram daging sapi sekitar 3 cm. Rebus dengan 1,5 liter air, didihkan dengan api sedang lalu kecilkan api. Buang buih yang muncul, masak 60 sampai 75 menit hingga empuk. Angkat daging dan sisakan kaldunya.~Belah kluwek lalu ambil isinya. Pilih yang isinya hitam pekat dan tidak berbau tajam atau pahit, buang yang berwarna kecokelatan atau terasa pahit. Rendam isi kluwek dalam air hangat 10 menit.~Haluskan bawang merah, bawang putih, kemiri, kunyit, cabai merah, dan isi kluwek.~Tumis bumbu halus dengan 3 sendok makan minyak dan api sedang selama 5 menit bersama serai dan lengkuas yang dimemarkan serta daun jeruk, hingga harum dan matang.~Masukkan tumisan ke dalam kaldu bersama daging, tambahkan 1,5 sendok teh garam, lalu masak dengan api kecil selama 30 menit.~Seduh tauge dengan air panas 1 menit. Sajikan rawon panas dengan tauge dan sambal."
+    }
       ]
 }
