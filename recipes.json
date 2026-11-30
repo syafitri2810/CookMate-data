@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "foods": [
+    {
+      "nama_kategori": "Sarapan",
+      "nama": "Pancake Pisang",
+      "deskripsi": "Pancake empuk dengan potongan pisang, dimasak di wajan antilengket tanpa oven.",
+      "biaya_estimasi": 12000,
+      "waktu_masak": 15,
+      "kesulitan": "Mudah",
+      "porsi": 2,
+      "gambar": "pancake_pisang",
+      "bahan": "Tepung Terigu:100:gram:1;Telur Ayam:1:butir:1;Pisang:2:buah:1;Gula Pasir:2:sdm:1;Baking Powder:1:sdt:1;Margarin:1:sdm:0;Garam:::0",
+      "langkah": "Campur 100 gram tepung terigu, 1 sendok teh baking powder, 2 sendok makan gula, dan sejumput garam di dalam mangkuk.~Kocok 1 butir telur bersama 120 ml air, tuang ke campuran tepung lalu aduk sebentar hingga rata. Sedikit gumpalan tidak apa-apa, jangan diaduk terlalu lama agar pancake tetap empuk.~Iris tipis 1 pisang lalu campurkan ke adonan. Sisakan 1 pisang lagi untuk hiasan.~Lelehkan setengah sendok makan margarin di wajan antilengket dengan api kecil. Tuang satu sendok sayur adonan, masak 2 sampai 3 menit hingga muncul gelembung dan pinggirnya kering.~Balik pancake dan masak 1 sampai 2 menit hingga kecokelatan. Ulangi sampai adonan habis, hasilnya sekitar 4 pancake. Sajikan dengan irisan pisang."
+    },
+    {
+      "nama_kategori": "Sarapan",
+      "nama": "Nasi Uduk",
+      "deskripsi": "Nasi gurih yang dimasak dengan santan, serai, dan daun salam, disajikan bersama telur dadar dan bawang goreng.",
+      "biaya_estimasi": 17000,
+      "waktu_masak": 40,
+      "kesulitan": "Sedang",
+      "porsi": 3,
+      "gambar": "nasi_uduk",
+      "bahan": "Beras:200:gram:1;Santan:200:ml:1;Serai:1:batang:1;Daun Salam:2:lembar:1;Telur Ayam:3:butir:1;Bawang Merah:4:siung:1;Garam:::0;Minyak Goreng::sdm:0",
+      "langkah": "Cuci 200 gram beras hingga air cucian jernih lalu tiriskan. Memarkan serai.~Masukkan beras, 200 ml santan, 100 ml air, serai, daun salam, dan 1 sendok teh garam ke rice cooker lalu aduk rata. Masak seperti nasi biasa. Tanpa rice cooker, masak di panci dengan api sedang sambil diaduk 8 sampai 10 menit hingga cairan terserap, lalu tutup dan kukus dengan api kecil 20 menit.~Selagi nasi dimasak, iris tipis bawang merah lalu goreng dengan minyak panas api sedang selama 3 sampai 4 menit hingga kuning keemasan. Tiriskan.~Kocok 3 butir telur dengan sedikit garam. Buat dadar tipis dengan 1 sendok makan minyak dan api sedang, sekitar 1 sampai 2 menit per sisi. Gulung lalu iris.~Aduk nasi perlahan setelah matang dan diamkan 5 menit. Sajikan dengan dadar dan bawang goreng."
+    },
+    {
+      "nama_kategori": "Sarapan",
+      "nama": "Bubur Ayam",
+      "deskripsi": "Bubur nasi lembut dengan suwiran ayam, daun bawang, seledri, dan kecap manis.",
+      "biaya_estimasi": 18000,
+      "waktu_masak": 50,
+      "kesulitan": "Sedang",
+      "porsi": 3,
+      "gambar": "https://github.com/syafitri2810/CookMate-data/blob/main/bubur_ayam.jpg?raw=true",
+      "bahan": "Beras:150:gram:1;Dada Ayam:200:gram:1;Bawang Putih:3:siung:1;Daun Bawang:2:batang:1;Kecap Manis:2:sdm:0;Seledri:1:batang:0;Kaldu Bubuk:1:sdt:0;Garam:::0;Merica Bubuk:::0",
+      "langkah": "Cuci 150 gram beras, masukkan ke panci bersama 1,2 liter air dan 1 sendok teh garam. Didihkan dengan api sedang lalu kecilkan api.~Masak 35 sampai 40 menit sambil diaduk setiap 5 menit agar tidak lengket di dasar, hingga beras hancur dan bubur mengental.~Rebus 200 gram dada ayam dengan 400 ml air dan 2 siung bawang putih yang digeprek selama 15 menit hingga matang dan tidak ada bagian merah muda. Angkat, suwir halus, lalu sisakan kaldunya.~Tambahkan 1 sendok teh kaldu bubuk dan sedikit merica ke bubur. Bila terlalu kental, tuang sedikit kaldu rebusan ayam.~Iris halus daun bawang, seledri, dan 1 siung bawang putih sisanya. Tata bubur di mangkuk, taburi ayam suwir dan irisan, lalu tambahkan kecap manis."
+    },
