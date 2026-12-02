@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "foods": [
     {
       "nama_kategori": "Sarapan",
@@ -24,18 +24,6 @@
       "gambar": "https://github.com/syafitri2810/CookMate-data/blob/main/nasi_uduk.jpg?raw=true",
       "bahan": "Beras:200:gram:1;Santan:200:ml:1;Serai:1:batang:1;Daun Salam:2:lembar:1;Telur Ayam:3:butir:1;Bawang Merah:4:siung:1;Garam:::0;Minyak Goreng::sdm:0",
       "langkah": "Cuci 200 gram beras hingga air cucian jernih lalu tiriskan. Memarkan serai.~Masukkan beras, 200 ml santan, 100 ml air, serai, daun salam, dan 1 sendok teh garam ke rice cooker lalu aduk rata. Masak seperti nasi biasa. Tanpa rice cooker, masak di panci dengan api sedang sambil diaduk 8 sampai 10 menit hingga cairan terserap, lalu tutup dan kukus dengan api kecil 20 menit.~Selagi nasi dimasak, iris tipis bawang merah lalu goreng dengan minyak panas api sedang selama 3 sampai 4 menit hingga kuning keemasan. Tiriskan.~Kocok 3 butir telur dengan sedikit garam. Buat dadar tipis dengan 1 sendok makan minyak dan api sedang, sekitar 1 sampai 2 menit per sisi. Gulung lalu iris.~Aduk nasi perlahan setelah matang dan diamkan 5 menit. Sajikan dengan dadar dan bawang goreng."
-    },
-    {
-      "nama_kategori": "Sarapan",
-      "nama": "Bubur Ayam",
-      "deskripsi": "Bubur nasi lembut dengan suwiran ayam, daun bawang, seledri, dan kecap manis.",
-      "biaya_estimasi": 18000,
-      "waktu_masak": 50,
-      "kesulitan": "Sedang",
-      "porsi": 3,
-      "gambar": "https://github.com/syafitri2810/CookMate-data/blob/main/bubur_ayam.jpg?raw=true",
-      "bahan": "Beras:150:gram:1;Dada Ayam:200:gram:1;Bawang Putih:3:siung:1;Daun Bawang:2:batang:1;Kecap Manis:2:sdm:0;Seledri:1:batang:0;Kaldu Bubuk:1:sdt:0;Garam:::0;Merica Bubuk:::0",
-      "langkah": "Cuci 150 gram beras, masukkan ke panci bersama 1,2 liter air dan 1 sendok teh garam. Didihkan dengan api sedang lalu kecilkan api.~Masak 35 sampai 40 menit sambil diaduk setiap 5 menit agar tidak lengket di dasar, hingga beras hancur dan bubur mengental.~Rebus 200 gram dada ayam dengan 400 ml air dan 2 siung bawang putih yang digeprek selama 15 menit hingga matang dan tidak ada bagian merah muda. Angkat, suwir halus, lalu sisakan kaldunya.~Tambahkan 1 sendok teh kaldu bubuk dan sedikit merica ke bubur. Bila terlalu kental, tuang sedikit kaldu rebusan ayam.~Iris halus daun bawang, seledri, dan 1 siung bawang putih sisanya. Tata bubur di mangkuk, taburi ayam suwir dan irisan, lalu tambahkan kecap manis."
     },
     {
       "nama_kategori": "Makan Siang",
