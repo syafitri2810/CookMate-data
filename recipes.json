@@ -60,6 +60,30 @@
       "gambar": "https://github.com/syafitri2810/CookMate-data/blob/main/rawon_sapi.jpg?raw=true",
       "bahan": "Daging Sapi:400:gram:1;Kluwek:3:butir:1;Bawang Merah:6:siung:1;Bawang Putih:4:siung:1;Kemiri:3:butir:1;Kunyit:1:ruas:1;Lengkuas:2:ruas:1;Serai:2:batang:1;Daun Jeruk:3:lembar:1;Cabai Merah:3:buah:0;Tauge:100:gram:0;Garam:::0;Minyak Goreng::sdm:0",
       "langkah": "Potong 400 gram daging sapi sekitar 3 cm. Rebus dengan 1,5 liter air, didihkan dengan api sedang lalu kecilkan api. Buang buih yang muncul, masak 60 sampai 75 menit hingga empuk. Angkat daging dan sisakan kaldunya.~Belah kluwek lalu ambil isinya. Pilih yang isinya hitam pekat dan tidak berbau tajam atau pahit, buang yang berwarna kecokelatan atau terasa pahit. Rendam isi kluwek dalam air hangat 10 menit.~Haluskan bawang merah, bawang putih, kemiri, kunyit, cabai merah, dan isi kluwek.~Tumis bumbu halus dengan 3 sendok makan minyak dan api sedang selama 5 menit bersama serai dan lengkuas yang dimemarkan serta daun jeruk, hingga harum dan matang.~Masukkan tumisan ke dalam kaldu bersama daging, tambahkan 1,5 sendok teh garam, lalu masak dengan api kecil selama 30 menit.~Seduh tauge dengan air panas 1 menit. Sajikan rawon panas dengan tauge dan sambal."
+    },
+     {
+      "nama_kategori": "Makan Malam",
+      "nama": "Bakso Sapi",
+      "deskripsi": "Bakso sapi buatan sendiri yang kenyal dengan kuah bening berbawang goreng.",
+      "biaya_estimasi": 40000,
+      "waktu_masak": 70,
+      "kesulitan": "Sulit",
+      "porsi": 4,
+      "gambar": "https://github.com/syafitri2810/CookMate-data/blob/main/bakso_sapi.jpg?raw=true",
+      "bahan": "Daging Sapi Giling:300:gram:1;Tepung Tapioka:60:gram:1;Bawang Putih:4:siung:1;Es Batu:50:gram:1;Bawang Merah:3:siung:0;Daun Bawang:1:batang:0;Seledri:1:batang:0;Kaldu Bubuk:1:sdt:0;Garam:::0;Merica Bubuk:::0;Minyak Goreng::sdm:0",
+      "langkah": "Gunakan daging giling yang masih dingin dan es batu yang sudah dihancurkan. Kupas dan haluskan bawang putih.~Proses 300 gram daging bersama 50 gram es batu, bawang putih, 1 sendok teh garam, dan setengah sendok teh merica di blender atau food processor. Lakukan beberapa kali jeda hingga halus dan lengket, jangan sampai adonan menjadi hangat.~Pindahkan ke wadah, campur dengan 60 gram tepung tapioka, lalu uleni 2 sampai 3 menit hingga kalis.~Didihkan 1,5 liter air lalu kecilkan api hingga hanya mendidih pelan. Dengan tangan basah, bentuk adonan menjadi bola lalu masukkan satu per satu ke dalam air.~Rebus hingga bakso mengapung lalu tambah 3 sampai 5 menit, angkat dan tiriskan.~Iris tipis bawang merah dan goreng dengan 3 sendok makan minyak selama 3 menit hingga keemasan. Didihkan 800 ml air dengan 1 sendok teh kaldu bubuk, garam, dan merica. Sajikan bakso dengan kuah, bawang goreng, daun bawang, dan seledri."
+    },
+    {
+      "nama_kategori": "Makan Malam",
+      "nama": "Sop Buntut",
+      "deskripsi": "Sop buntut sapi berkuah bening dengan wortel dan kentang, empuk hingga lepas dari tulang.",
+      "biaya_estimasi": 80000,
+      "waktu_masak": 180,
+      "kesulitan": "Sulit",
+      "porsi": 4,
+      "gambar": "https://github.com/syafitri2810/CookMate-data/blob/main/sop_buntut.jpg?raw=true",
+      "bahan": "Buntut Sapi:500:gram:1;Wortel:2:buah:1;Kentang:2:buah:1;Bawang Putih:4:siung:1;Bawang Merah:3:siung:1;Pala Bubuk:0.5:sdt:1;Cengkih:3:butir:0;Daun Bawang:2:batang:0;Seledri:2:batang:0;Tomat:1:buah:0;Merica Bubuk:::0;Garam:::0;Minyak Goreng::sdm:0",
+      "langkah": "Cuci 500 gram buntut sapi lalu rebus dengan 1 liter air selama 5 menit. Buang air rebusannya dan bersihkan buih dari buntut.~Masukkan buntut ke panci dengan 2 liter air baru lalu didihkan. Kecilkan api, tutup sebagian, dan masak 2 sampai 2,5 jam hingga empuk. Dengan panci presto waktunya sekitar 40 menit. Tambahkan air panas bila kuah menyusut.~Iris bawang putih dan bawang merah, lalu tumis dengan 2 sendok makan minyak dan api sedang selama 2 menit bersama pala dan cengkih hingga harum.~Masukkan tumisan ke dalam kaldu buntut. Potong wortel dan kentang 3 cm lalu masukkan setelah buntut empuk, masak 15 sampai 20 menit hingga empuk.~Bumbui 1,5 sendok teh garam dan setengah sendok teh merica. Tambahkan tomat, daun bawang, dan seledri iris, lalu angkat dan sajikan panas."
     }
       ]
 }
